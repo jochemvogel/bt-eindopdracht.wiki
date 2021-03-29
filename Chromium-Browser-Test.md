@@ -1,5 +1,3 @@
-# Chromium Browser Test
-
 Tested Edge 88 as well (also a Chromium browser). I can conclude that everything works on modern Chromium browsers. I choose to disable JS and CSS instead.
 
 **Disabled CSS on /:**
@@ -17,3 +15,5 @@ Tested Edge 88 as well (also a Chromium browser). I can conclude that everything
 **Disabled JS (menu btn will go to bottom page):**
 
 ![Disabled JS => Navigation ](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.08.27.png)
+
+## Conclusion
