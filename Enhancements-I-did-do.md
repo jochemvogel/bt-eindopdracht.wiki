@@ -15,5 +15,16 @@ I use a few icons (menu & view match), but they do not improve the UX of users t
 I downloaded some Google Fonts and put them to a local folder `/public/fonts`. A link the the Google Fonts will be an extra request. When the user has slow internet, this could cause a problem. To fix this I added local fonts AND used fallback fonts.
 
 ## 5. Accessibility
+I did the 'basic accessibility' by myself. So I added aria labels and id's to forms. After checking the site with a tool there was one contrast issue:
 
+![Contrast issue](https://github.com/jochemvogel/bt-eindopdracht/blob/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.20.03.png)
 
+That was a quick fix.
+
+![Fixed contrast](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.21.07.png)
+
+Besides that there was also an error with the (empty) navigation button. I added 'Menu' as the value of the button and this fixed the problem. This was one thing I missed. It's good to have 'menu' above the menu button. There could be some users that don't know that that small hamburger thing is a menu (don't even know it's a hamburger, btw).
+
+Last, but not least, I added a 'go to navigation' link (similar to 'skip to main content'). It will appear on the first tab.
+
+![Go to navigation](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.39.25.png)
