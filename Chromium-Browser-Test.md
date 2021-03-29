@@ -1,21 +1,25 @@
-# Chrome 88
+# Chrome 88 (Mac)
 
 Tested Edge 88 as well (also a Chromium browser). I can conclude that everything works on modern Chromium browsers. I choose to disable JS and CSS instead.
 
-**Disabled CSS on /:**
+## Disabled CSS on /
 
 ![Disabled CSS 1](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.06.53.png)
 
-**Disabled CSS on /details:**
+## Disabled CSS on /details
 
 ![Disabled CSS 2](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.06.53.png)
 
-**Disabled JS on /details (notification button is gone):**
+## Disabled JS on /details (notification button is gone)
 
 ![Disabled JS => Notification button is gone](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.07.58.png)
 
-**Disabled JS (menu btn will go to bottom page):**
+## Disabled JS (menu btn will go to bottom page)
 
 ![Disabled JS => Navigation ](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.08.27.png)
+
+
+***
+
 
 ## Conclusion
