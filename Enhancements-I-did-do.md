@@ -19,7 +19,7 @@ I did the 'basic accessibility' by myself. So I added aria labels and id's to fo
 
 ![Contrast issue](https://github.com/jochemvogel/bt-eindopdracht/blob/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.20.03.png)
 
-That was a quick fix.
+That was a quick fix. Updating `hsl(0, 0%, 50%)` to `hsl(0, 0%, 34%)`
 
 ![Fixed contrast](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.21.07.png)
 
