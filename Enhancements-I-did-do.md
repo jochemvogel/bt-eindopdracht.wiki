@@ -28,3 +28,5 @@ Besides that there was also an error with the (empty) navigation button. I added
 Last, but not least, I added a 'go to navigation' link (similar to 'skip to main content'). It will appear on the first tab.
 
 ![Go to navigation](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/a11y/Screenshot%202021-03-29%20at%2015.39.25.png)
+
+There are no errors anymore. Still one alerts, but it says that there is a redundant link. That’s right because of the ‘Go back’ link and the link in de navigation (on the bottom). Don’t have the need to change that.
