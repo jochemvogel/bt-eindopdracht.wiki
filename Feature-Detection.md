@@ -26,3 +26,26 @@ if (ua.includes("safari")) {
 ```
 
 With that you could exclude safari users. It's not possible to add this in the function mentioned before, because that function is fired on a button click, while you want to disable that same button before that click.
+
+I also use browser detection in CSS (fonts):
+
+```css
+@font-face {
+    font-family: 'Bangers';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.eot'); /* IE9 Compat Modes */
+    src: local(''),
+         url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+         url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.woff') format('woff'), /* Modern Browsers */
+         url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+         url('/fonts/bangers-v13-latin/bangers-v13-latin-regular.svg#Bangers') format('svg'); /* Legacy iOS */
+}
+```
+
+Based on the browser it will use the right format.
+
+***
+
+Besides that I didn't really use Feature Detection. I was at some point that I could add a grid and add some `@supports (display: grid)`, but didn't really need a grid after all. I'm sure that after this course I've a pretty good understanding of what feature detection is and how I can implement it.
