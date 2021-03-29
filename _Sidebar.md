@@ -18,9 +18,7 @@
 # 💫 Enhancement
 * [Enhancements I did do](https://github.com/jochemvogel/bt-eindopdracht/wiki/Enhancements-I-did-do)
 * [Enhancements I did not do](https://github.com/jochemvogel/bt-eindopdracht/wiki/Enhancements-I-did-not-do)
-
-# 🕵🏻‍♂️ Feature Detection
-* [Implementations](https://github.com/jochemvogel/bt-eindopdracht/wiki/Feature-Detection)
+* [Feature Detection](https://github.com/jochemvogel/bt-eindopdracht/wiki/Feature-Detection)
 
 # 🔍 Review
 * What did go well/what did I learn
