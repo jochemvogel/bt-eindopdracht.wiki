@@ -1,4 +1,4 @@
-# Firefox 51
+# Firefox 51 (Mac)
 
 ## Modal out the view
 
