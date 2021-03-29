@@ -1,4 +1,4 @@
-# Chrome 88 (Mac)
+# Chrome 88 (Windows)
 
 Tested Edge 88 as well (also a Chromium browser). I can conclude that everything works on modern Chromium browsers. I choose to disable JS and CSS instead.
 
