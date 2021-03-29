@@ -1,4 +1,4 @@
-# Safari
+# Safari iPhone 12 mini
 
 ## Screenshot iOS
 
