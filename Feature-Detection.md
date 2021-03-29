@@ -1,1 +1,1 @@
-It's not really an enhancement
+Feature Detection is part of Progressive Enhancement. In Progressive Enhancement you focus on making your website accessible for everyone, while with Feature Detection you focus on the browser/user agent part of it. You want to make your website/app accessible for everyone despite the browser they have/use.
