@@ -1,4 +1,4 @@
-# [Home](https://github.com/jochemvogel/bt-eindopdracht/wiki)
+# [👋 Home](https://github.com/jochemvogel/bt-eindopdracht/wiki)
 
 # 🎓 Course
 * [Course Information](https://github.com/jochemvogel/bt-eindopdracht/wiki/Course-Information)
