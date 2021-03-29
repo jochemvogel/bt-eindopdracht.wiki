@@ -1,3 +1,5 @@
+# Chrome 88
+
 Tested Edge 88 as well (also a Chromium browser). I can conclude that everything works on modern Chromium browsers. I choose to disable JS and CSS instead.
 
 **Disabled CSS on /:**
