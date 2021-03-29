@@ -15,7 +15,7 @@
 * UC Browser (Non-android)
 
 # Enhancement
-* Enhancements I did
+* Enhancements I did do
 * Enhancements I did not do
 
 # Review
