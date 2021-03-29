@@ -5,6 +5,7 @@
 * [Assignment 1](https://github.com/jochemvogel/browser-technologies-2021/tree/master/opdrachten/opdracht1)
 * [Assignment 2](https://github.com/sjagoori/pe/wiki/4.-Muis-Trackpad)
 * [Use Case](https://github.com/jochemvogel/bt-eindopdracht/wiki/Use-Case)
+* [Layers](https://github.com/jochemvogel/bt-eindopdracht/wiki/Layers)
 
 # 🧪 Browser Testing
 * [Test Report](https://github.com/jochemvogel/bt-eindopdracht/wiki/Test-Report)
