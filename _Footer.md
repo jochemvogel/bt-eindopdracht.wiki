@@ -1,1 +1,1 @@
-_Minor Web - Browser Technologies | **[Jochem Vogel](https://github.com/jochemvogel)**_
+_Minor Web - Browser Technologies_ | **[Jochem Vogel](https://github.com/jochemvogel)**
