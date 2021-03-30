@@ -15,3 +15,4 @@
 ***
 
 ## Conclusion
+This was (unexpectedly) a pretty good browser. Only the custom fonts did not work, but I've a fallback font (cursive).
