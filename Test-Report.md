@@ -56,4 +56,4 @@ script.js:41 Uncaught TypeError: Failed to construct 'Notification': Illegal con
 That could be just a Chrome thing. On Samsung Internet I do not get the same error in the console. I even turned the notifications on and off and that didn't work either. Haven't figured it out yet. Seems to be something with the Service Worker, but haven't implemented that in this project.
 
 ## UC Browser (Moto G7 Play)
-This was (unexpectedly) a pretty good browser. Only the custom fonts did not work
+This was (unexpectedly) a pretty good browser. Only the custom fonts did not work, but I've a fallback font (cursive).
