@@ -20,4 +20,4 @@ _Didn't understand why the fonts weren't working. Couldn't find the answer on th
 ***
 
 ## Conclusion
-This was (unexpectedly) a pretty good browser. Only the custom fonts did not work, but I've a fallback font (cursive).
+This was (unexpectedly) a pretty good browser. The custom fonts once did not work, but I've a fallback font (cursive).
