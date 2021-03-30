@@ -28,4 +28,4 @@ _You can't really see it, but I hovered over the button. In the bottom left corn
 
 ## Conclusion
 
-No problems in Chromium. I honestly already expected it, because I made it in Chrome 89.
+No problems in Chromium. I honestly already expected it, because I developed in Chrome 89.
