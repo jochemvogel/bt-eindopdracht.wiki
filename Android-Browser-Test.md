@@ -25,3 +25,5 @@ script.js:41 Uncaught TypeError: Failed to construct 'Notification': Illegal con
 ```
 
 That could be just a Chrome thing. On Samsung Internet I do not get the same error in the console. I even turned the notifications on and off and that didn't work either. Haven't figured it out yet. Seems to be something with the Service Worker, but haven't implemented that in this project.
+
+I even don't get a notification on the latest version of Firefox (on Browserstack). So maybe it's just a Browserstack thing. It says (documentation) that it allows push notifications, but it's not working for me. While it's working when I use Firefox without a VM (own machine).
