@@ -19,3 +19,24 @@ It's not supported in Firefox. A choose to separate the date and time (two diffe
 ## Request notifications
 
 ![Request notifications](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/firefox/Screenshot%202021-03-28%20at%2017.40.45.png)
+
+
+***
+
+## Conclusion
+_I also put the text below in the [overall test report](https://github.com/jochemvogel/bt-eindopdracht/wiki/Test-Report)_
+
+First I did not specify `left: 0;` and `top: 0;` on the modal, so it was half on the page. This was a quick fix by adding this to the modal.
+
+Besides that `<input type="datetime-local">` is not supported in this browser. On caniuse.com you can see that 'Date and time input types' are supported in Firefox 57 and higher. And even worse: `datetime-local` is not supported in Firefox at all. `<input type="datetime-local">` returns `2021-03-28T19:39`, so let the user fill in it's own date is not really an option.
+
+MDN says: _"Because of the limited browser support for `datetime-local`, and the variations in how the inputs work, it may currently still be best to use a framework or library to present these, or to use a custom input of your own. Another option is to use separate `date` and `time` inputs, each of which is more widely supported than `datetime-local`"_
+
+I could do two things:
+
+1.  As MDN suggesties: Add a separate date and time.
+2.  Make a check if the browser supports the input datetimelocal. If it does, do nothing. Otherwise display a text field.
+
+I decided to choose for the first one, because the user can't do anything wrong then. I had to rewrite some stuff, but in the end Firefox users can also edit/add matches.
+
+With this changes I got the expected behaviour on Firefox.
