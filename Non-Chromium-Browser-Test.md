@@ -43,7 +43,7 @@ I could do two things:
 
 I decided to choose for the first one, because the user can't do anything wrong then. I had to rewrite some stuff, but in the end Firefox users can also edit/add matches.
 
-For a while I thought I fixed it (without testing again of course). Then I decided to test it again. And apparently it didn't work. HOW?! Well.. `<input type="date">` and `<input type="time">` is not supported in the Firefox version.. I had to make a workaround again. I thought: maybe I can make a ⓘ icon. On hover a small text box will appear with some explanation about what to fill in. But... What if CSS is disabled. Yup, another option. How I fixed it now is by adding a placeholder. This placeholder isn't visible on devices that support that input type. I added `dd-mm-yyyy` as placeholder on the date and `10:00` as placeholder on the time.
+For a while I thought I fixed it (without testing again of course). Then I decided to test it again. And apparently it didn't work. HOW?! Well.. `<input type="date">` and `<input type="time">` are not supported in the Firefox version.. I had to make a workaround again. I thought: maybe I can make a ⓘ icon. On hover a small text box will appear with some explanation about what to fill in. But... What if CSS is disabled. Yup, another option. How I fixed it now is by adding a placeholder. This placeholder isn't visible on devices that support that input type. I added `dd-mm-yyyy` as placeholder on the date and `10:00` as placeholder on the time.
 
 Maybe I can do it with some other tricks, but for now this is OK (if you ask me)
 
