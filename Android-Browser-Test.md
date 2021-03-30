@@ -12,3 +12,16 @@
 ***
 
 ## Conclusion
+_I also put the text below in the [overall test report](https://github.com/jochemvogel/bt-eindopdracht/wiki/Test-Report)_
+
+Custom fonts do not work. Fortunately I’ve callback fonts, so it will 'fall back' to cursive.
+
+Notifications work (asking for permission), but it’s not sending anything. So that’s weird. Maybe it's a thing with the VM, because I use Browserstack.
+
+On the same device, but on Chrome I got:
+
+```
+script.js:41 Uncaught TypeError: Failed to construct 'Notification': Illegal constructor. Use ServiceWorkerRegistration.showNotification() instead.
+```
+
+That could be just a Chrome thing. On Samsung Internet I do not get the same error in the console. I even turned the notifications on and off and that didn't work either. Haven't figured it out yet. Seems to be something with the Service Worker, but haven't implemented that in this project.
