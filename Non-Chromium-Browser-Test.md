@@ -16,10 +16,14 @@ It's not supported in Firefox. A choose to separate the date and time (two diffe
 
 ![Date time local not supported](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/firefox/Screenshot%202021-03-28%20at%2017.39.19.png)
 
+
+## Date and time input type 'fix'
+
+![Screenshot date and time input](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/firefox/Screenshot%202021-03-30%20at%2010.19.34.png)
+
 ## Request notifications
 
 ![Request notifications](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/firefox/Screenshot%202021-03-28%20at%2017.40.45.png)
-
 
 ***
 
@@ -38,5 +42,9 @@ I could do two things:
 2.  Make a check if the browser supports the input datetimelocal. If it does, do nothing. Otherwise display a text field.
 
 I decided to choose for the first one, because the user can't do anything wrong then. I had to rewrite some stuff, but in the end Firefox users can also edit/add matches.
+
+For a while I thought I fixed it (without testing again of course). Then I decided to test it again. And apparently it didn't work. HOW?! Well.. `<input type="date">` and `<input type="time">` is not supported in the Firefox version.. I had to make a workaround again. I thought: maybe I can make a ⓘ icon. On hover a small text box will appear with some explanation about what to fill in. But... What if CSS is disabled. Yup, another option. How I fixed it now is by adding a placeholder. This placeholder isn't visible on devices that support that input type. I added `dd-mm-yyyy` as placeholder on the date and `10:00` as placeholder on the time.
+
+Maybe I can do it with some other tricks, but for now this is OK (if you ask me)
 
 With this changes I got the expected behaviour on Firefox.
