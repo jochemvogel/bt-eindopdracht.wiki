@@ -19,6 +19,8 @@ It's not supported in Firefox. A choose to separate the date and time (two diffe
 
 ## Date and time input type 'fix'
 
+_**Edit**: I updated `dd-mm-yy` to the correct `dd-mm-yyyy` after seeing this screenshot, so that's already fixed._
+
 ![Screenshot date and time input](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/firefox/Screenshot%202021-03-30%20at%2010.19.34.png)
 
 ## Request notifications
