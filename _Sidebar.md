@@ -21,6 +21,6 @@
 * [Feature Detection](https://github.com/jochemvogel/bt-eindopdracht/wiki/Feature-Detection)
 
 # 🔍 Review
-* Overall thoughts
+* [Overall thoughts](https://github.com/jochemvogel/bt-eindopdracht/wiki/Overall-Thoughts)
 * [Sources](https://github.com/jochemvogel/bt-eindopdracht/wiki/Sources)
 
