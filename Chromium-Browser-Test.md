@@ -18,6 +18,8 @@ _**Edit**: I removed the `<ol>` later. Thought it was a nice idea, but without i
 
 ## Disabled JS (menu btn will go to bottom page)
 
+_You can't really see it, but I hovered over the button. In the bottom left corner you see the URL_
+
 ![Disabled JS => Navigation ](https://raw.githubusercontent.com/jochemvogel/bt-eindopdracht/master/docs/screenshots/chrome/Screenshot%202021-03-28%20at%2020.08.27.png)
 
 
